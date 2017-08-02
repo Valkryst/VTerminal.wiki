@@ -1,5 +1,9 @@
 Only monospace and square fonts will render correctly.
 
+Ensure the font png image uses a transparent background with white characters. The program relies on this and unintended behaviour could occur with any other settings.
+
+---
+
 * Download and install [BMFont](http://www.angelcode.com/products/bmfont/).
 * Under *Options->Font Settings*
     * Font: Specify whichever font you want to use.
