@@ -1,6 +1,4 @@
-Only monospace and square fonts will render correctly. 
-
-Regular fonts, with variable widths/heights on each character, will most-likely render incorrectly.
+Only monospace and square fonts will render correctly.
 
 * Download and install [BMFont](http://www.angelcode.com/products/bmfont/).
 * Under *Options->Font Settings*
