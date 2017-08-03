@@ -45,7 +45,7 @@ The default values can be found in the reset function of the [PanelBuilder class
 
 ---
 
-``java
+```java
 Thread.sleep(50);
 ```
 
