@@ -71,4 +71,4 @@ This redraws the Panel.
 
 ## Result
 
-![](http://imgur.com/8Z6r6Bu)
+![](http://i.imgur.com/8Z6r6Bu.png)
