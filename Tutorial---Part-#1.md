@@ -11,14 +11,17 @@ import java.net.URISyntaxException;
 
 public class Driver {
     public static void main(final String[] args) throws IOException, URISyntaxException, InterruptedException {
-        final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/20pt/bitmap.png",
-                                                   "Fonts/DejaVu Sans Mono/20pt/data.fnt",
-                                                             1);
-        final Panel panel = new PanelBuilder().setFont(font).build();
+            final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/20pt/bitmap.png", 
+                                                         "Fonts/DejaVu Sans Mono/20pt/data.fnt", 
+                                                         1);
 
-        Thread.sleep(50);
-        panel.getScreen().clear('X');
-        panel.draw();
+            final PanelBuilder builder = new PanelBuilder();
+            builder.setFont(font);
+            final Panel panel = builder.build();
+
+            Thread.sleep(50);
+            panel.getScreen().clear('X');
+            panel.draw();
     }
 }
 ```
@@ -36,7 +39,9 @@ This loads a font, supplied by VTerminal, from within the Jar file. You can view
 ---
 
 ```java
-final Panel panel = new PanelBuilder().setFont(font).build();
+final PanelBuilder builder = new PanelBuilder();
+builder.setFont(font);
+final Panel panel = builder.build();
 ```
 
 This constructs a new [Panel](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/Panel.html) using the default values along with the font we've loaded.
