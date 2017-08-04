@@ -1,10 +1,13 @@
 ```java
 try {
     final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/20pt/bitmap.png", "Fonts/DejaVu Sans Mono/20pt/data.fnt", 1);
-    final Panel panel = new PanelBuilder().setFont(font).build();
+
+    final PanelBuilder builder = new PanelBuilder();
+    builder.setFont(font);
+    final Panel panel = builder.build();
 
     Thread.sleep(50);
-    panel.getCurrentScreen().clear('X');
+    panel.getScreen().clear('X');
     panel.draw();
 } catch (final IOException | InterruptedException | URISyntaxException e) {
     e.printStackTrace();
