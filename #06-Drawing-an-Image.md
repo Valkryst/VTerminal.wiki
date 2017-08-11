@@ -32,6 +32,10 @@ public class Driver {
 }
 ```
 
+For the image to show up with the correct aspect ratio, the [ImagePrinter](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/printer/ImagePrinter.java) maps each horizontal pixel to two character cells and each vertical pixel to one character cell.
+
+This scaling can be adjusted by altering the *scaleX* and *scaleY* variables of the ImagePrinter.
+
 ## Code Explanation
 
 ```java
