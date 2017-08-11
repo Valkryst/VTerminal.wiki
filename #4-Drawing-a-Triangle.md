@@ -39,7 +39,7 @@ public class Driver {
 
 The [TrianglePrinter](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/printer/TrianglePrinter.java) is a wrapper around the [LinePrinter](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/printer/LinePrinter.java). This means that the TrianglePrinter calls the LinePrinter to draw each side of the triangle onto the screen.
 
-Because of this reliance on the LinePrinter, the TrianglePrinter may not output results as well as you may expect from a more mathematical triangle algorithm.
+Because of this reliance on the LinePrinter, the TrianglePrinter may not output results as well as you may expect from a more specific mathematical triangle drawing algorithm.
 
 ## Code Explanation
 
