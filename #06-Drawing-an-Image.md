@@ -1,4 +1,4 @@
-# Draw a Rectangle
+# Draw an Image
 
 ```java
 import com.valkryst.VTerminal.Panel;
