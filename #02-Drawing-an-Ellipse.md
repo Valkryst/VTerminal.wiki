@@ -40,7 +40,7 @@ final EllipsePrinter printer = new EllipsePrinter();
 
 This constructs a new [EllipsePrinter](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/printer/EllipsePrinter.java). You can view the documentation [here](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/printer/EllipsePrinter.html).
 
-You can reuse the printer, so you won't need to create a new RectanglePrinter every time you want to print a new ellipse.
+You can reuse the printer, so you won't need to create a new EllipsePrinter every time you want to print a new ellipse.
 
 ---
 
