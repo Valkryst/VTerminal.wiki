@@ -1,4 +1,4 @@
-# Draw a Rectangle
+# Draw an Ellipse
 
 ```java
 import com.valkryst.VTerminal.Panel;
