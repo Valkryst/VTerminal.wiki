@@ -1,6 +1,6 @@
 A Font is comprised of an image file and a text file that tells the [FontLoader](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/font/FontLoader.java) how to split-up the image file into individual character images.
 
-# Creating a Font
+## Creating a Font
 
 Only mono-space and square fonts will render correctly.
 
