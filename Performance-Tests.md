@@ -1,8 +1,9 @@
-# Version 1.7.5-ALPHA
+# Version 1.9.0-ALPHA
 
 ## Ubuntu 16.04.3 LTS
 
-* Intel(R) Core(TM) it-3570k CPU @ 3.40GHz
-* 16GB DDR3 RAM
+* CPU: Intel(R) Core(TM) it-3570k CPU @ 3.40GHz
+* RAM: 16GB DDR3
+* Graphics: Xeon E3-1200 v2/3rd Gen Core processor Graphics Controller
 
-![](http://i.imgur.com/pmQbmC0.png)
+    Avg Draw Time: 2.385791 ms		Avg FPS: 419.148199		Total Measurements: 4000
