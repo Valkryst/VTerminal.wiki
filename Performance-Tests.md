@@ -1,4 +1,4 @@
-# Version 1.9.0-ALPHA
+All tests were run on version 1.9.0-ALPHA using the SampleDrawTime class.
 
 ## Ubuntu 16.04.3 LTS
 
