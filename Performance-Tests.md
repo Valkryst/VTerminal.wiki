@@ -1,17 +1,15 @@
-All tests were run using the SampleDrawTime class.
+All tests were run using the SampleDrawTime class which is designed to be *much* more intensive than any normal use of VTerminal.
 
 Any tests above 200FPS are considered a success. All other tests are failures and will be investigated.
 
-Results can vary by ~0.5-1.5ms depending on workload.
-
 ## Ubuntu 16.04.3 LTS
 
-    Avg Draw Time: 1.793586 ms	Avg FPS: 557.542264	Total Measurements: 4000
+    Avg Draw Time: 2.292564 ms	Avg FPS: 436.192839	Total Measurements: 4000	Cached Images: 3564
 
 * CPU: Intel(R) Core(TM) i5-3570k CPU @ 3.40GHz
 * RAM: 16GB DDR3
 * Graphics: Xeon E3-1200 v2/3rd Gen Core processor Graphics Controller
-* Run with version 1.11.1-ALPHA
+* Run with version 1.12.0-ALPHA
 
 ## Windows 10 x64 Professional Edition
 
