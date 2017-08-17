@@ -17,7 +17,7 @@ Results can vary by ~0.5-1.5ms depending on workload.
 
     Avg Draw Time: 3.754323 ms	Avg FPS: 266.359607	Total Measurements: 4000
 
-* CPU: Intel(R) Core(TM) i7-4790k CPU @ 4.00GHz 4.00 GHz
+* CPU: Intel(R) Core(TM) i7-4790k CPU @ 4.00GHz 4.00GHz
 * RAM: 16GB DDR3
 * Graphics: NVIDIA GeForce GTX 970
 * Run with version 1.10.0-ALPHA
