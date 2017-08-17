@@ -6,12 +6,12 @@ Results can vary by ~0.5-1.5ms depending on workload.
 
 ## Ubuntu 16.04.3 LTS
 
-    Avg Draw Time: 1.841208 ms	Avg FPS: 543.121690	Total Measurements: 4000
+    Avg Draw Time: 1.793586 ms	Avg FPS: 557.542264	Total Measurements: 4000
 
 * CPU: Intel(R) Core(TM) i5-3570k CPU @ 3.40GHz
 * RAM: 16GB DDR3
 * Graphics: Xeon E3-1200 v2/3rd Gen Core processor Graphics Controller
-* Run with version 1.10.0-ALPHA
+* Run with version 1.11.1-ALPHA
 
 ## Windows 10 x64 Professional Edition
 
