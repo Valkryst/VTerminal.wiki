@@ -24,5 +24,5 @@ Any tests that dip below 120FPS will be investigated.
 * CPU: Intel(R) Core(TM) i7-4790k CPU @ 4.00GHz 4.00GHz
 * RAM: 16GB DDR3
 * Graphics: NVIDIA GeForce GTX 970
-* JRE: 1.8.0_141-b15
+* JRE: build 9+181
 * Run with version 1.15.0-ALPHA
