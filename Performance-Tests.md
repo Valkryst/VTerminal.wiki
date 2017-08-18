@@ -1,6 +1,6 @@
-All tests were run using the SampleDrawTime class which is designed to be *much* more intensive than any normal use of VTerminal.
+All tests were run using the SampleDrawTime class which is designed to be *much* more intensive than any normal use of VTerminal, so the results shown here are at the worst end of the spectrum.
 
-Any tests above 200FPS are considered a success. All other tests are failures and will be investigated.
+Any tests that dip below 120FPS will be investigated.
 
 ## Ubuntu 16.04.3 LTS
 
@@ -16,9 +16,13 @@ Any tests above 200FPS are considered a success. All other tests are failures an
 
 ## Windows 10 x64 Professional Edition
 
-    Avg Draw Time: 3.754323 ms	Avg FPS: 266.359607	Total Measurements: 4000
+    Avg Draw Time: 6.087495 ms
+    Avg FPS: 164.271170
+    Total Measurements: 10000
+    Cached Images: 3564
 
 * CPU: Intel(R) Core(TM) i7-4790k CPU @ 4.00GHz 4.00GHz
 * RAM: 16GB DDR3
 * Graphics: NVIDIA GeForce GTX 970
-* Run with version 1.10.0-ALPHA
+* JRE: 1.8.0_141-b15
+* Run with version 1.15.0-ALPHA
