@@ -4,7 +4,10 @@ Any tests above 200FPS are considered a success. All other tests are failures an
 
 ## Ubuntu 16.04.3 LTS
 
-    Avg Draw Time: 2.418246 ms	Avg FPS: 413.522859	Total Measurements: 4000	Cached Images: 3564
+    Avg Draw Time: 2.418246 ms
+    Avg FPS: 413.522859
+    Total Measurements: 4000
+    Cached Images: 3564
 
 * CPU: Intel(R) Core(TM) i5-3570k CPU @ 3.40GHz
 * RAM: 16GB DDR3
