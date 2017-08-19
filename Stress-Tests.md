@@ -2,6 +2,8 @@ All tests were run using the SampleDrawTime class which is designed to be *much*
 
 Any tests that dip below 120FPS will be investigated.
 
+If you would like to have your test results listed here, then open an issue with your results and system specs.
+
 ## Ubuntu 16.04.3 LTS
 
     Avg Draw Time: 2.418246 ms
