@@ -19,9 +19,9 @@ If you would like to have your test results listed here, then open an issue with
 
 ## Windows 10 x64 Professional Edition
 
-    Avg Draw Time: 4.936724 ms
-    Avg FPS: 202.563500
-    Total Measurements: 7719
+    Avg Draw Time: 3.666211 ms
+    Avg FPS: 272.761166
+    Total Measurements: 7021
     Cached Images: 3564
 
 * CPU: Intel(R) Core(TM) i7-4790k CPU @ 4.00GHz 4.00GHz
