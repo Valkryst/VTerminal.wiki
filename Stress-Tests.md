@@ -6,9 +6,9 @@ If you would like to have your test results listed here, then open an issue with
 
 ## Ubuntu 16.04.3 LTS
 
-    Avg Draw Time: 2.418246 ms
-    Avg FPS: 413.522859
-    Total Measurements: 4000
+    Avg Draw Time: 1.823118 ms
+    Avg FPS: 548.510818
+    Total Measurements: 6527
     Cached Images: 3564
 
 * CPU: Intel(R) Core(TM) i5-3570k CPU @ 3.40GHz
