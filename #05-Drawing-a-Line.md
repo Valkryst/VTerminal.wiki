@@ -5,7 +5,7 @@ import com.valkryst.VTerminal.Panel;
 import com.valkryst.VTerminal.builder.PanelBuilder;
 import com.valkryst.VTerminal.font.Font;
 import com.valkryst.VTerminal.font.FontLoader;
-import com.valkryst.VTerminal.printer.TrianglePrinter;
+import com.valkryst.VTerminal.printer.LinePrinter;
 
 import java.awt.Point;
 import java.io.IOException;
