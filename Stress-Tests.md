@@ -14,7 +14,7 @@ If you would like to have your test results listed here, then open an issue with
 * CPU: Intel(R) Core(TM) i5-3570k CPU @ 3.40GHz
 * RAM: 16GB DDR3
 * Graphics: Xeon E3-1200 v2/3rd Gen Core processor Graphics Controller
-* Run with version 1.15.0-ALPHA
+* Run with version 1.1.0-BETA
 
 ## Windows 10 x64 Professional Edition
 
