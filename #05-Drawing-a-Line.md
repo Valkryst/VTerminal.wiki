@@ -23,12 +23,6 @@ public class Driver {
 
         Thread.sleep(50);
 
-        final Point[] points = new Point[] {
-                new Point(20, 2),
-                new Point(2, 20),
-                new Point(2, 10)
-        };
-
         final LinePrinter printer = new LinePrinter();
         printer.print(panel, 0, 0, 80, 24);
 
