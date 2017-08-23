@@ -1,31 +1,7 @@
-If the terminal is updating slowly and you're using a large (>10,000 variations) number of characters with different fore/background colors and horizontal/vertical flip settings, then try increasing the size of your Panel's ColoredImageCache.
+Anytime there is a large number (>100) new unique characters to render, where none of the new characters exist in the image cache, you may notice a short render delay.
 
-Here's an example of how to use a ColoredImageCache which will allow for up to 50,000 cached images:
+Each of the new characters may need to have their fore/background colors changed, horizontal/vertical flips applied, and then the result needs to be converted from a BufferedImage into a VolatileImage before being placed into the cache. These operations may only take a fraction of a millisecond, but they can add up to cause a noticeable delay when re-drawing a screen.
 
-```java
-import com.valkryst.VTerminal.Panel;
-import com.valkryst.VTerminal.builder.PanelBuilder;
-import com.valkryst.VTerminal.font.Font;
-import com.valkryst.VTerminal.font.FontLoader;
+It's recommended that you pre-load characters into the cache if you know they will be used. If you don't do this, then VTerminal will load them on-demand. Although this should only be necessary in extreme situations.
 
-import java.io.IOException;
-import java.net.URISyntaxException;
-
-public class Driver {
-    public static void main(final String[] args) throws IOException, URISyntaxException, InterruptedException {
-        final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/20pt/bitmap.png",
-                                                     "Fonts/DejaVu Sans Mono/20pt/data.fnt",
-                                                     1);
-
-        final PanelBuilder builder = new PanelBuilder();
-        builder.setFont(font);
-        builder.setImageCache(new ColoredImageCache(font, 50_000));
-
-        final Panel panel = builder.build();
-    }
-}
-```
-
-
-
-    
+Pre-loading can be done using the [loadIntoCache](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/misc/ImageCache.html#loadIntoCache-com.valkryst.VTerminal.AsciiCharacter-) function of the [ImageCache](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ImageCache.java) class.
