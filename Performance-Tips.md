@@ -1,4 +1,4 @@
-Anytime there is a large number (>100) new unique characters to render, where none of the new characters exist in the image cache, you may notice a short render delay.
+Anytime there is a large number (>200) new unique characters to render, where none of the new characters exist in the image cache, you may notice a short render delay.
 
 Each of the new characters may need to have their fore/background colors changed, horizontal/vertical flips applied, and then the result needs to be converted from a BufferedImage into a VolatileImage before being placed into the cache. These operations may only take a fraction of a millisecond, but they can add up to cause a noticeable delay when re-drawing a screen.
 
