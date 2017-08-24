@@ -7,15 +7,15 @@ If you would like to have your test results listed here, then open an issue with
 
 ## Ubuntu 16.04.3 LTS
 
-    Avg Draw Time: 1.823118 ms
-    Avg FPS: 548.510818
-    Total Measurements: 6527
-    Cached Images: 3564
+    Avg Draw Time: 0.945322 ms
+    Avg FPS: 1057.840423
+    Total Measurements: 8821
+    Cached Images: 9720
 
 * CPU: Intel(R) Core(TM) i5-3570k CPU @ 3.40GHz
 * RAM: 16GB DDR3
 * Graphics: Xeon E3-1200 v2/3rd Gen Core processor Graphics Controller
-* Run with version 1.1.0-BETA
+* Run with version 1.2.0-BETA
 
 ## Windows 10 x64 Professional Edition
 
@@ -26,4 +26,4 @@ If you would like to have your test results listed here, then open an issue with
 
 * RAM: 16GB DDR3
 * Graphics: NVIDIA GeForce GTX 970
-* Run with version 1.2.0-BETA (Modified)
+* Run with version 1.2.0-BETA
