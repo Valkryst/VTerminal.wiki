@@ -19,11 +19,11 @@ If you would like to have your test results listed here, then open an issue with
 
 ## Windows 10 x64 Professional Edition
 
-    Avg Draw Time: 3.157947 ms
-    Avg FPS: 316.661420
-    Total Measurements: 9048
+    Avg Draw Time: 3.515905 ms
+    Avg FPS: 284.421762
+    Total Measurements: 8197
     Cached Images: 9720
 
 * RAM: 16GB DDR3
 * Graphics: NVIDIA GeForce GTX 970
-* Run with version 1.2.0-BETA
+* Run with version 2.2.0-BETA
