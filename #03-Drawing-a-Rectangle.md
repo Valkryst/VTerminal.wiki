@@ -7,6 +7,7 @@ import com.valkryst.VTerminal.font.Font;
 import com.valkryst.VTerminal.font.FontLoader;
 import com.valkryst.VTerminal.printer.RectanglePrinter;
 
+import java.awt.Point;
 import java.io.IOException;
 import java.net.URISyntaxException;
 
@@ -25,7 +26,7 @@ public class Driver {
         final RectanglePrinter printer = new RectanglePrinter();
         printer.setHeight(4);
         printer.setWidth(14);
-        printer.print(panel, 10, 10);
+        printer.print(panel, new Point(10, 10));
 
         panel.draw();
     }
@@ -54,7 +55,7 @@ This sets the width and height of the rectangle to be drawn.
 ---
 
 ```java
-printer.print(panel, 10, 10);
+printer.print(panel, new Point(10, 10));
 ```
 
 This prints a rectangle to the panel. The rectangle's top-left corner will be at the cell (10x, 10y) on-screen.
