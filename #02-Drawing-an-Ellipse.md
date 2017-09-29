@@ -7,6 +7,7 @@ import com.valkryst.VTerminal.font.Font;
 import com.valkryst.VTerminal.font.FontLoader;
 import com.valkryst.VTerminal.printer.EllipsePrinter;
 
+import java.awt.Point;
 import java.io.IOException;
 import java.net.URISyntaxException;
 
@@ -25,7 +26,7 @@ public class Driver {
         final EllipsePrinter printer = new EllipsePrinter();
         printer.setWidth(6);
         printer.setHeight(8);
-        printer.print(panel, 10, 10);
+        printer.print(panel, new Point(10, 10));
 
         panel.draw();
     }
@@ -54,7 +55,7 @@ This sets the width and height of the ellipse to be drawn.
 ---
 
 ```java
-printer.print(panel, 10, 10);
+printer.print(panel, new Point(10, 10));
 ```
 
 This prints an ellipse to the panel. The center of the ellipse will be at the cell (10x, 10y) on-screen.
