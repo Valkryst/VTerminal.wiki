@@ -7,7 +7,6 @@ import com.valkryst.VTerminal.font.Font;
 import com.valkryst.VTerminal.font.FontLoader;
 import com.valkryst.VTerminal.printer.LinePrinter;
 
-import java.awt.Point;
 import java.io.IOException;
 import java.net.URISyntaxException;
 
