@@ -37,7 +37,7 @@ If you would like to have your test results listed here, then open an issue with
     Cached Images: 9720
 
 * CPU: Quad Cortex A53 @ 1.2GHz
-* RAM: 768MB
-* Graphics RAM: 256MB
+* RAM: 864MB
+* Graphics RAM: 160MB
 * Graphics: 400MHz VideoCore IV
 * Run with version 2.9.2-BETA
