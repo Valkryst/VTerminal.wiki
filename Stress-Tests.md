@@ -19,12 +19,25 @@ If you would like to have your test results listed here, then open an issue with
 
 ## Windows 10 x64 Professional Edition
 
-    Avg Draw Time: 3.585817 ms
-    Avg FPS: 278.876510
-    Total Measurements: 8213
+    Avg Draw Time: 4.986411 ms
+    Avg FPS: 200.545027
+    Total Measurements: 5366
     Cached Images: 9720
 
 * CPU: Intel(R) Core(TM) i7-4790k CPU @ 4.00GHz 4.00GHz
 * RAM: 16GB DDR3
 * Graphics: NVIDIA GeForce GTX 970
-* Run with version 2.7.0-BETA
+* Run with version 2.9.2-BETA
+
+## Raspbian on Raspberry Pi 3 B
+
+    Avg Draw Time: 202.566657 ms
+    Avg FPS: 4.936546
+    Total Measurements: 9970
+    Cached Images: 9720
+
+* CPU: Quad Cortex A53 @ 1.2GHz
+* RAM: 768MB
+* Graphics RAM: 256MB
+* Graphics: 400MHz VideoCore IV
+* Run with version 2.9.2-BETA
