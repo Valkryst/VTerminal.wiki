@@ -31,13 +31,13 @@ If you would like to have your test results listed here, then open an issue with
 
 ## Raspbian on Raspberry Pi 3 B
 
-    Avg Draw Time: 202.566657 ms
-    Avg FPS: 4.936546
-    Total Measurements: 9970
+    Avg Draw Time: 205.481751 ms
+    Avg FPS: 4.866612
+    Total Measurements: 9981
     Cached Images: 9720
 
 * CPU: Quad Cortex A53 @ 1.2GHz
 * RAM: 864MB
 * Graphics RAM: 160MB
 * Graphics: 400MHz VideoCore IV
-* Run with version 2.9.2-BETA
+* Run with version 2.9.3-BETA
