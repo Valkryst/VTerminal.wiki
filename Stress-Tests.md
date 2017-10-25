@@ -26,7 +26,7 @@ If you would like to have your test results listed here, then open an issue with
 * CPU: Intel(R) Core(TM) i7-4790k CPU @ 4.00GHz 4.00GHz
 * RAM: 16GB DDR3
 * Graphics: NVIDIA GeForce GTX 970
-* Run with version 2.9.4-BETA
+* Run with version 2.10.0-BETA
 
 ## Raspbian on Raspberry Pi 3 B
 
