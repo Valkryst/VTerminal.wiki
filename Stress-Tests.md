@@ -1,6 +1,6 @@
 * All tests are run using the SampleDrawTime class.
 * The test is designed to be ***much*** more intensive than any normal use of VTerminal, so the results are at the worst end of the spectrum.
-* The "Total Measurements" value will vary from test-to-test as the final result deletes the lowest, and highest, 20% of measurements for a more accurate result.
+* The "Total Measurements" value will vary from test-to-test as the final result deletes the lowest, and highest, 10% of measurements for a more accurate result.
 
 If you would like to have your test results listed here, then open an issue with your results and system specs.
 
