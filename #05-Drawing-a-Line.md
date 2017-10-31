@@ -7,6 +7,7 @@ import com.valkryst.VTerminal.font.Font;
 import com.valkryst.VTerminal.font.FontLoader;
 import com.valkryst.VTerminal.printer.LinePrinter;
 
+import java.awt.Point;
 import java.io.IOException;
 import java.net.URISyntaxException;
 
@@ -23,7 +24,7 @@ public class Driver {
         Thread.sleep(50);
 
         final LinePrinter printer = new LinePrinter();
-        printer.print(panel, 0, 0, 80, 24);
+        printer.print(panel, new Point(0, 0), new Point(80, 24));
 
         panel.draw();
     }
@@ -47,7 +48,7 @@ You can reuse the printer, so you won't need to create a new LinePrinter every t
 ---
 
 ```java
-printer.print(panel,  0, 0, 80, 24);
+printer.print(panel, new Point(0, 0), new Point(80, 24));
 ```
 
 This prints a line from the point (0x, 0y) to the point (80x, 24y).
