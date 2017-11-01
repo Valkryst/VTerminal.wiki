@@ -7,7 +7,7 @@
 
 ## Character Cell Process
 
-1. If a character has been significantly updated/altered (colors changed, shaders added/removed, character changed, etc...) or if the character has never had a sprite generated, then the *ImageCache* will generate the sprite for the character.
+1. If a character has been significantly updated/altered (colors changed, shaders added/removed, character changed, etc...) or if the character has never had a sprite generated, then the *ImageCache* will generate a new sprite for the character.
     1. The base image is loaded.
     2. The character's colors are applied to the image.
     3. The character's shaders are applied to the image.
