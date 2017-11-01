@@ -10,6 +10,6 @@ Pre-loading can be done using the [loadIntoCache](https://valkryst.github.io/VTe
 
 ## Shaders
 
-Adding or removing a shader causes the ImageCache to re-generate the sprite of the *AsciiCharacter*/*AsciiTile* that the shader is added to. This causes a number of computationally expensive operations to be run.
+Adding or removing a shader to/from a *AsciiCharacter*/*AsciiTile* causes the ImageCache to re-generate the sprite of the object. This causes a number of computationally expensive operations to be run.
 
 I advise you to use shaders sparingly and with some forethought because they can, and will, affect your render performance.
