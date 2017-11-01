@@ -13,3 +13,4 @@
     3. The character's shaders are applied to the image.
     4. The image is converted from a BufferedImage into a VolatileImage.
     5. The image is cached.
+2. The character's image is retrieved from the *ImageCache* and drawn to the screen.
