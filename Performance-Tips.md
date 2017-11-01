@@ -6,10 +6,8 @@ It's recommended that you pre-load characters into the cache if you know they wi
 
 Pre-loading can be done using the [loadIntoCache](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/misc/ImageCache.html#loadIntoCache-com.valkryst.VTerminal.AsciiCharacter-) function of the [ImageCache](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ImageCache.java) class.
 
----
-
 ## Shaders
 
-Adding or removing a shader to/from a *AsciiCharacter*/*AsciiTile* causes the ImageCache to re-generate the sprite of the object. This causes a number of computationally expensive operations to be run.
+Adding or removing a shader to/from am *AsciiCharacter*/*AsciiTile* causes the ImageCache to re-generate the sprite of the object. This causes a number of computationally expensive operations to be run.
 
 I advise you to use shaders sparingly and with some forethought because they can, and will, affect your render performance.
