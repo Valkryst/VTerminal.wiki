@@ -28,7 +28,7 @@ public class Driver {
         final BufferedImage image = ImageIO.read(new File("C:/Users/Valkryst/Desktop/ImagePrinterTest.png"));
 
         final ImagePrinter printer = new ImagePrinter(image);
-        printer.print(panel, 0, 0);
+        printer.print(panel, new Point(0, 0));
 
         panel.draw();
     }
@@ -60,7 +60,7 @@ You can reuse the printer, but only to draw the image that it was created with. 
 ---
 
 ```java
-printer.print(panel, 0, 0);
+printer.print(panel, new Point(0, 0));
 ```
 
 This prints the image to the panel. The image's top-left corner will be at the cell (10x, 10y) on-screen.
