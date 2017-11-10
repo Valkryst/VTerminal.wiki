@@ -11,13 +11,7 @@ import java.net.URISyntaxException;
 
 public class Driver {
     public static void main(final String[] args) throws IOException, URISyntaxException, InterruptedException {
-        final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/20pt/bitmap.png",
-                                                     "Fonts/DejaVu Sans Mono/20pt/data.fnt",
-                                                     1);
-
-        final PanelBuilder builder = new PanelBuilder();
-        builder.setFont(font);
-        final Panel panel = builder.build();
+        final Panel panel = new PanelBuilder().build();
 
         Thread.sleep(50);
         panel.getScreen().clear('X');
@@ -29,22 +23,10 @@ public class Driver {
 ## Code Explanation
 
 ```java
-final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/20pt/bitmap.png",
-                                             "Fonts/DejaVu Sans Mono/20pt/data.fnt",
-                                             1);
+final Panel panel = new PanelBuilder().build();
 ```
 
-This loads a font, supplied by VTerminal, from within the Jar file. You can view the method documentation [here](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/font/FontLoader.html#loadFont-java.lang.String-java.lang.String-int-).
-
----
-
-```java
-final PanelBuilder builder = new PanelBuilder();
-builder.setFont(font);
-final Panel panel = builder.build();
-```
-
-This constructs a new [Panel](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/Panel.html) using the default values along with the font we've loaded.
+This constructs a new [Panel](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/Panel.html).
 
 The default values can be found in the reset function of the [PanelBuilder class](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/builder/PanelBuilder.java).
 
