@@ -6,15 +6,15 @@ If you would like to have your test results listed here, then open an issue with
 
 ## Ubuntu 16.04.3 LTS
 
-    Avg Draw Time: 1.129539 ms
-    Avg FPS: 885.317297
-    Total Measurements: 7099
+    Avg Draw Time: 1.452934 ms
+    Avg FPS: 688.262313
+    Total Measurements: 6079
     Cached Images: 9720
 
 * CPU: Intel(R) Core(TM) i5-3570k CPU @ 3.40GHz
 * RAM: 16GB DDR3
 * Graphics: Xeon E3-1200 v2/3rd Gen Core processor Graphics Controller
-* Run with version 2.17.0-BETA
+* Run with version 2.20.0-BETA
 
 ## Windows 10 x64 Professional Edition
 
