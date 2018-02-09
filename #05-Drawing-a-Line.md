@@ -13,9 +13,12 @@ import java.net.URISyntaxException;
 
 public class Driver {
     public static void main(final String[] args) throws IOException, URISyntaxException, InterruptedException {
-        final Panel panel = new PanelBuilder().build();
+        final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/18pt/bitmap.png", "Fonts/DejaVu Sans Mono/18pt/data.fnt", 1);
 
-        Thread.sleep(50);
+        final PanelBuilder panelBuilder = new PanelBuilder();
+        panelBuilder.setFont(font);
+
+        final Panel panel = panelBuilder.build();
 
         final LinePrinter printer = new LinePrinter();
         printer.print(panel, new Point(0, 0), new Point(80, 24));
