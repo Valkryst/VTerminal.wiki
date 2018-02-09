@@ -11,12 +11,7 @@ import java.net.URISyntaxException;
 
 public class Driver {
     public static void main(final String[] args) throws IOException, URISyntaxException, InterruptedException {
-        final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/18pt/bitmap.png", "Fonts/DejaVu Sans Mono/18pt/data.fnt", 1);
-
-        final PanelBuilder panelBuilder = new PanelBuilder();
-        panelBuilder.setFont(font);
-
-        final Panel panel = panelBuilder.build();
+        final Panel panel = new PanelBuilder().build();
 
         panel.getScreen().clear('X');
         panel.draw();
@@ -27,21 +22,12 @@ public class Driver {
 ## Code Explanation
 
 ```java
-final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/18pt/bitmap.png", "Fonts/DejaVu Sans Mono/18pt/data.fnt", 1);
+final Panel panel = new PanelBuilder().build();
 ```
 
-This loads the *18pt DejaVu Sans Mono* font, provided with VTerminal, for use.
+This creates a new Panel using the default values.
 
----
-
-```java
-final PanelBuilder panelBuilder = new PanelBuilder();
-panelBuilder.setFont(font);
-```
-
-This constructs a new [Panel](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/Panel.html).
-
-The default values can be found in the reset function of the [PanelBuilder class](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/builder/PanelBuilder.java).
+The default values can be found in the reset function of the [PanelBuilder class](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/builder/PanelBuilder.java)
 
 ---
 
