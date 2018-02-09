@@ -10,7 +10,7 @@ import java.io.IOException;
 import java.net.URISyntaxException;
 
 public class Driver {
-    public static void main(final String[] args) throws IOException, URISyntaxException, InterruptedException {
+    public static void main(final String[] args) throws IOException, URISyntaxException {
         final Panel panel = new PanelBuilder().build();
 
         panel.getScreen().clear('X');
