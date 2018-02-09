@@ -18,7 +18,6 @@ public class Driver {
 
         final Panel panel = panelBuilder.build();
 
-        Thread.sleep(50);
         panel.getScreen().clear('X');
         panel.draw();
     }
@@ -28,22 +27,21 @@ public class Driver {
 ## Code Explanation
 
 ```java
-final Panel panel = new PanelBuilder().build();
+final Font font = FontLoader.loadFontFromJar("Fonts/DejaVu Sans Mono/18pt/bitmap.png", "Fonts/DejaVu Sans Mono/18pt/data.fnt", 1);
+```
+
+This loads the *18pt DejaVu Sans Mono* font, provided with VTerminal, for use.
+
+---
+
+```java
+final PanelBuilder panelBuilder = new PanelBuilder();
+panelBuilder.setFont(font);
 ```
 
 This constructs a new [Panel](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/Panel.html).
 
 The default values can be found in the reset function of the [PanelBuilder class](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/builder/PanelBuilder.java).
-
----
-
-```java
-Thread.sleep(50);
-```
-
-This causes the program to, for the most part, stop running for ~50 milliseconds. We need to give the Panel some time to show up on-screen before we start working with it, or else you'll run into a mess of exceptions.
-
-If you have any exceptions from the code before the Panel shows up on-screen, then try increasing this value in increments of 50 or 100.
 
 ---
 
