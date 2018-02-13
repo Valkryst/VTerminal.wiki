@@ -11,3 +11,8 @@ Pre-loading can be done using the [loadIntoCache](https://valkryst.github.io/VTe
 Adding or removing a shader to/from am *AsciiCharacter*/*AsciiTile* causes the ImageCache to re-generate the sprite of the object. This causes a number of computationally expensive operations to be run.
 
 I advise you to use shaders sparingly and with some forethought because they can, and will, affect your render performance.
+
+## Hardware/Software
+
+* VTerminal relies on hardware acceleration when rendering, so your graphics settings will affect render times.
+    * For example, opening the *NVIDIA Control Panel*'s *Manage 3D Settings* menu and setting *Power management mode* to *Prefer maximum performance* reduced my average rendr time from ~7ms to ~3.5ms.
