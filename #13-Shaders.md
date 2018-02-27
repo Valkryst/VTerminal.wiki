@@ -4,15 +4,6 @@ Shaders can be added to individual *[AsciiCharacter](https://valkryst.github.io/
 
 There are many shaders supplied with VTerminal and they can, in many cases, be mixed and matched to produce a wide variety of effects. You can even create your own shaders with ease by implementing either the *Shader* or *CharShader* class and writing your own algorithm in the *run* function.
 
-## *Shader* vs *CharShader*
-
-* Shader
-    * Can be used with *AsciiCharacter* and *AsciiTile* objects.
-    * Can be used with other shaders.
-* CharShader
-    * Can only be used with *AsciiCharacter* objects.
-    * Cannot be used with other *CharShader* shaders, but can be used with other non-*CharShader* shaders.
-
 ## Sample Shaders
 
 This image may not include every currently available shader.
