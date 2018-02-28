@@ -22,7 +22,10 @@ If you would like to have your test results listed here, then open an issue with
 
 ### Full Screen Mode Results
 
-
+    Avg Draw Time: 5.382944 ms
+    Avg FPS: 185.771933
+    Total Measurements: 5958
+    Cached Images: 9720
 
 ## Windows 10 x64 Professional Edition
 
