@@ -1,19 +1,14 @@
-# Draw a Triangle
-
 ```java
-import com.valkryst.VTerminal.Panel;
-import com.valkryst.VTerminal.builder.PanelBuilder;
-import com.valkryst.VTerminal.font.Font;
-import com.valkryst.VTerminal.font.FontLoader;
+import com.valkryst.VTerminal.Screen;
 import com.valkryst.VTerminal.printer.TrianglePrinter;
 
-import java.awt.Point;
+import java.awt.*;
 import java.io.IOException;
-import java.net.URISyntaxException;
 
 public class Driver {
-    public static void main(final String[] args) throws IOException, URISyntaxException {
-        final Panel panel = new PanelBuilder().build();
+    public static void main(final String[] args) throws IOException {
+        final Screen screen = new Screen();
+        screen.addCanvasToFrame();
 
         final Point[] points = new Point[] {
                 new Point(20, 2),
@@ -22,18 +17,19 @@ public class Driver {
         };
 
         final TrianglePrinter printer = new TrianglePrinter();
-        printer.print(panel, points);
+        printer.print(screen.getTiles(), points);
 
-        panel.draw();
+        screen.draw();
     }
 }
+
 ```
 
 The [TrianglePrinter](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/printer/TrianglePrinter.java) is a wrapper around the [LinePrinter](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/printer/LinePrinter.java). This means that the TrianglePrinter calls the LinePrinter to draw each side of the triangle onto the screen.
 
 Because of this reliance on the LinePrinter, the TrianglePrinter may not output results as well as you may expect from a more specific mathematical triangle drawing algorithm.
 
-## Code Explanation
+### Code Explanation
 
 ```java
 final Point[] points = new Point[] {
@@ -58,11 +54,11 @@ You can reuse the printer, so you won't need to create a new TrianglePrinter eve
 ---
 
 ```java
-printer.print(panel, points);
+printer.print(screen.getTiles(), points);
 ```
 
 This prints a triangle to the panel using the array of points we created.
 
-## Result
+### Result
 
-![](http://i.imgur.com/p4nzXdM.png)
+![](https://i.imgur.com/pzwyKue.png)
