@@ -1,31 +1,23 @@
-# Draw a Line
-
 ```java
-import com.valkryst.VTerminal.Panel;
-import com.valkryst.VTerminal.builder.PanelBuilder;
-import com.valkryst.VTerminal.font.Font;
-import com.valkryst.VTerminal.font.FontLoader;
+import com.valkryst.VTerminal.Screen;
 import com.valkryst.VTerminal.printer.LinePrinter;
 
-import java.awt.Point;
+import java.awt.*;
 import java.io.IOException;
-import java.net.URISyntaxException;
 
 public class Driver {
-    public static void main(final String[] args) throws IOException, URISyntaxException {
-        final Panel panel = new PanelBuilder().build();
+    public static void main(final String[] args) throws IOException {
+        final Screen screen = new Screen();
+        screen.addCanvasToFrame();
 
         final LinePrinter printer = new LinePrinter();
-        printer.print(panel, new Point(0, 0), new Point(80, 24));
+        printer.print(screen.getTiles(), new Point(0, 0), new Point(80, 40));
 
-        panel.draw();
+        screen.draw();
     }
 }
+
 ```
-
-There are multiple methods for drawing a line, so the simple one-liner shown above is not the only way of drawing a line.
-
-I encourage you to look at the [documentation](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/printer/LinePrinter.java) for alternative *print* functions.
 
 ## Code Explanation
 
@@ -40,11 +32,11 @@ You can reuse the printer, so you won't need to create a new LinePrinter every t
 ---
 
 ```java
-printer.print(panel, new Point(0, 0), new Point(80, 24));
+printer.print(screen.getTiles(), new Point(0, 0), new Point(80, 40));
 ```
 
-This prints a line from the point (0x, 0y) to the point (80x, 24y).
+This prints a line from the point (0x, 0y) to the point (80x, 40y).
 
 ## Result
 
-![](http://i.imgur.com/UQ0gjJE.png)
+![](https://i.imgur.com/No5ZbVX.png)
