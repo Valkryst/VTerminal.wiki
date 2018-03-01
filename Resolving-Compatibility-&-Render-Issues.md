@@ -1,6 +1,6 @@
 If your issues are not resolved by the information on this page, then please open a GitHub issue and describe your problem. Determining the cause of your render issues may be helped by running your program with the `java -jar myprogram.jar -Dsun.java2d.trace=log,verbose` and including the console output in your report.
 
-## Windows
+---
 
 In some cases, when the Direct3D render pipeline is used, Full-Screen Exclusive Mode will either show a black or grey screen. This issue can easily be resolved.
 
