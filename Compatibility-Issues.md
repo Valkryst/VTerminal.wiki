@@ -32,4 +32,4 @@ System.setProperty("sun.java2d.d3d", "false");
 System.setProperty("sun.java2d.opengl", "true");
 ```
 
-**Your performance may seriously degrade when using Java2D, without Direct3D or OpenGL.**
+**Your performance may seriously degrade when using Java2D without Direct3D or OpenGL.**
