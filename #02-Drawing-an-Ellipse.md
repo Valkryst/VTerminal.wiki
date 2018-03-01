@@ -1,28 +1,26 @@
 # Draw an Ellipse
 
 ```java
-import com.valkryst.VTerminal.Panel;
-import com.valkryst.VTerminal.builder.PanelBuilder;
-import com.valkryst.VTerminal.font.Font;
-import com.valkryst.VTerminal.font.FontLoader;
+import com.valkryst.VTerminal.Screen;
 import com.valkryst.VTerminal.printer.EllipsePrinter;
 
-import java.awt.Point;
+import java.awt.*;
 import java.io.IOException;
-import java.net.URISyntaxException;
 
 public class Driver {
-    public static void main(final String[] args) throws IOException, URISyntaxException {
-        final Panel panel = new PanelBuilder().build();
+    public static void main(final String[] args) throws IOException {
+        final Screen screen = new Screen();
+        screen.addCanvasToFrame();
 
         final EllipsePrinter printer = new EllipsePrinter();
         printer.setWidth(6);
         printer.setHeight(8);
-        printer.print(panel, new Point(10, 10));
+        printer.print(screen.getTiles(), new Point(10, 10));
 
-        panel.draw();
+        screen.draw();
     }
 }
+
 ```
 
 ## Code Explanation
@@ -47,11 +45,11 @@ This sets the width and height of the ellipse to be drawn.
 ---
 
 ```java
-printer.print(panel, new Point(10, 10));
+printer.print(screen.getTiles(), new Point(10, 10));
 ```
 
-This prints an ellipse to the panel. The center of the ellipse will be at the cell (10x, 10y) on-screen.
+This prints an ellipse to the Screen. The center of the ellipse will be at the cell (10x, 10y) on-screen.
 
 ## Result
 
-![](http://i.imgur.com/cUpMYzK.png)
+![](https://i.imgur.com/0HJZQie.png)
