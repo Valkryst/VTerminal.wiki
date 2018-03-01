@@ -11,7 +11,7 @@ public class Driver {
 }
 ```
 
-## Code Explanation
+### Code Explanation
 
 ```java
 final Screen screen = new Screen();
