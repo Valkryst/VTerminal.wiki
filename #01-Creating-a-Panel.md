@@ -31,4 +31,4 @@ This adds the Screen to a Frame and displays it on the screen.
 
 ## Result
 
-![](http://i.imgur.com/8Z6r6Bu.png)
+![](https://i.imgur.com/FkEQqFF.png)
