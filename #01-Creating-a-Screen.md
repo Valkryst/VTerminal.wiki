@@ -1,5 +1,3 @@
-# Display a Terminal Window
-
 ```java
 import com.valkryst.VTerminal.Screen;
 
