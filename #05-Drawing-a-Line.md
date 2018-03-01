@@ -19,7 +19,7 @@ public class Driver {
 
 ```
 
-## Code Explanation
+### Code Explanation
 
 ```java
 final LinePrinter printer = new LinePrinter();
@@ -37,6 +37,6 @@ printer.print(screen.getTiles(), new Point(0, 0), new Point(80, 40));
 
 This prints a line from the point (0x, 0y) to the point (80x, 40y).
 
-## Result
+### Result
 
 ![](https://i.imgur.com/No5ZbVX.png)
