@@ -1,31 +1,26 @@
-# Draw a Rectangle
-
 ```java
-import com.valkryst.VTerminal.Panel;
-import com.valkryst.VTerminal.builder.PanelBuilder;
-import com.valkryst.VTerminal.font.Font;
-import com.valkryst.VTerminal.font.FontLoader;
+import com.valkryst.VTerminal.Screen;
 import com.valkryst.VTerminal.printer.RectanglePrinter;
 
-import java.awt.Point;
+import java.awt.*;
 import java.io.IOException;
-import java.net.URISyntaxException;
 
 public class Driver {
-    public static void main(final String[] args) throws IOException, URISyntaxException {
-        final Panel panel = new PanelBuilder().build();
+    public static void main(final String[] args) throws IOException {
+        final Screen screen = new Screen();
+        screen.addCanvasToFrame();
 
         final RectanglePrinter printer = new RectanglePrinter();
         printer.setHeight(4);
         printer.setWidth(14);
-        printer.print(panel, new Point(10, 10));
+        printer.print(screen.getTiles(), new Point(10, 10));
 
-        panel.draw();
+        screen.draw();
     }
 }
 ```
 
-## Code Explanation
+### Code Explanation
 
 ```java
 final RectanglePrinter printer = new RectanglePrinter();
@@ -47,11 +42,11 @@ This sets the width and height of the rectangle to be drawn.
 ---
 
 ```java
-printer.print(panel, new Point(10, 10));
+printer.print(screen.getTiles(), new Point(10, 10));
 ```
 
 This prints a rectangle to the panel. The rectangle's top-left corner will be at the cell (10x, 10y) on-screen.
 
-## Result
+### Result
 
-![](http://i.imgur.com/ZYjpDsM.png)
+![](https://i.imgur.com/RKEK2yA.png)
