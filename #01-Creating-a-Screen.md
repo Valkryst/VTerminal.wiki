@@ -27,6 +27,6 @@ screen.addCanvasToFrame();
 
 This adds the Screen to a Frame and displays it on the screen.
 
-## Result
+### Result
 
 ![](https://i.imgur.com/FkEQqFF.png)
