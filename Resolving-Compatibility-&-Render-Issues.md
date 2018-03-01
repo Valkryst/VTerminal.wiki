@@ -8,7 +8,9 @@ In some cases, when the Direct3D render pipeline is used, Full-Screen Exclusive 
 
 Uninstall all previous versions of the JRE, then install the latest version from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-### Solution #2 - Changing the Direct3D Rasterizer 
+### Solution #2 - Changing the Direct3D Rasterizer
+
+This mainly applies to Windows.
 
 There are a number of [Direct3D rasterizers](https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/java2dpipeline003.html) which you can use, they are *ref*, *rgb*, *hal*, and *tcl*. 
 
