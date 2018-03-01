@@ -6,7 +6,7 @@ In some cases, when the Direct3D render pipeline is used, Full-Screen Exclusive 
 
 ### Solution #1 - Update the JRE
 
-Uninstall all previous versions of the JRE, then install the latest version from (here)[http://www.oracle.com/technetwork/java/javase/downloads/index.html].
+Uninstall all previous versions of the JRE, then install the latest version from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
 ### Solution #2 - Changing the Direct3D Rasterizer 
 
