@@ -57,6 +57,6 @@ This prints the image to the panel. The image's top-left corner will be at the c
 
 ![](https://i.imgur.com/7MDE242.png)
 
-## Image Used
+### Image Used
 
 ![](http://i.imgur.com/B3oB4JW.png)
