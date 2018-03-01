@@ -4,7 +4,11 @@ If your issues are not resolved by the information on this page, then please ope
 
 In some cases, when the Direct3D render pipeline is used, Full-Screen Exclusive Mode will either show a black or grey screen. This issue can easily be resolved.
 
-### Solution #1 - Changing the Direct3D Rasterizer 
+### Solution #1 - Update the JRE
+
+Uninstall all previous versions of the JRE, then install the latest version from (here)[http://www.oracle.com/technetwork/java/javase/downloads/index.html].
+
+### Solution #2 - Changing the Direct3D Rasterizer 
 
 There are a number of [Direct3D rasterizers](https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/java2dpipeline003.html) which you can use, they are *ref*, *rgb*, *hal*, and *tcl*. 
 
@@ -12,7 +16,7 @@ To change the rasterizer, simply create an Environment Variable called *J2D_D3D_
 
 I've had good results with both *hal* and *tcl*, and this solution will generally resolve any render issues you might encounter.
 
-### Solution #2 - Disabling Direct3D & Enabling OpenGL
+### Solution #3 - Disabling Direct3D & Enabling OpenGL
 
 With Java2D, there are three main render pipelines. They are Java2D, OpenGL, and Direct3D.
 
@@ -23,7 +27,7 @@ System.setProperty("sun.java2d.d3d", "false");
 System.setProperty("sun.java2d.opengl", "true");
 ```
 
-### Solution #3 - Disabling Direct3D & Disabling OpenGL
+### Solution #4 - Disabling Direct3D & Disabling OpenGL
 
 As with the previous solution, you can perform this step VIA program arguments or code. To do this VIA arguments, simply run your program with the `java -jar myprogram.jar -Dsun.java2d.d3d=false -Dsun.java2d.opengl=false`. To do this VIA code, you'll want to have the following statements at the beginning of your program, before anything else.
 
