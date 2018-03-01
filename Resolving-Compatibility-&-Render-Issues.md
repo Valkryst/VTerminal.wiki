@@ -1,4 +1,4 @@
-If your issues are not resolved by the information on this page, then please open a GitHub issue and describe your problem. Determining the cause of your render issues may be helped by running your program with the `java -jar myprogram.jar 
+If your issues are not resolved by the information on this page, then please open a GitHub issue and describe your problem. Determining the cause of your render issues may be helped by running your program with the `java -jar myprogram.jar -Dsun.java2d.trace=log,verbose` and including the console output in your report.
 
 ## Windows
 
