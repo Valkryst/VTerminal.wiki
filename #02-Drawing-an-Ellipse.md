@@ -1,5 +1,3 @@
-# Draw an Ellipse
-
 ```java
 import com.valkryst.VTerminal.Screen;
 import com.valkryst.VTerminal.printer.EllipsePrinter;
@@ -23,7 +21,7 @@ public class Driver {
 
 ```
 
-## Code Explanation
+### Code Explanation
 
 ```java
 final EllipsePrinter printer = new EllipsePrinter();
@@ -50,6 +48,6 @@ printer.print(screen.getTiles(), new Point(10, 10));
 
 This prints an ellipse to the Screen. The center of the ellipse will be at the cell (10x, 10y) on-screen.
 
-## Result
+### Result
 
 ![](https://i.imgur.com/0HJZQie.png)
