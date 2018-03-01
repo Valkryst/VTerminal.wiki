@@ -1,29 +1,24 @@
-# Draw an Image
-
 ```java
-import com.valkryst.VTerminal.Panel;
-import com.valkryst.VTerminal.builder.PanelBuilder;
-import com.valkryst.VTerminal.font.Font;
-import com.valkryst.VTerminal.font.FontLoader;
+import com.valkryst.VTerminal.Screen;
 import com.valkryst.VTerminal.printer.ImagePrinter;
 
 import javax.imageio.ImageIO;
-import java.awt.Point;
+import java.awt.*;
 import java.awt.image.BufferedImage;
 import java.io.File;
 import java.io.IOException;
-import java.net.URISyntaxException;
 
 public class Driver {
-    public static void main(final String[] args) throws IOException, URISyntaxException {
-        final Panel panel = new PanelBuilder().build();
+    public static void main(final String[] args) throws IOException {
+        final Screen screen = new Screen();
+        screen.addCanvasToFrame();
 
-        final BufferedImage image = ImageIO.read(new File("C:/Users/Valkryst/Desktop/ImagePrinterTest.png"));
+        final BufferedImage image = ImageIO.read(new File("C:/Users/Valkryst/Programming/Java/VTerminal/res_test/ImagePrinterTest.png"));
 
         final ImagePrinter printer = new ImagePrinter(image);
-        printer.print(panel, new Point(0, 0));
+        printer.print(screen.getTiles(), new Point(0, 0));
 
-        panel.draw();
+        screen.draw();
     }
 }
 ```
@@ -32,13 +27,13 @@ By default, the [ImagePrinter](https://github.com/Valkryst/VTerminal/blob/master
 
 This scaling can be adjusted by altering the *scaleX* and *scaleY* variables of the ImagePrinter.
 
-## Code Explanation
+### Code Explanation
 
 ```java
-final BufferedImage image = ImageIO.read(new File("C:/Users/Valkryst/Desktop/ImagePrinterTest.png"));
+final BufferedImage image = ImageIO.read(new File("C:/Users/Valkryst/Programming/Java/VTerminal/res_test/ImagePrinterTest.png"));
 ```
 
-This loads an image, from the desktop, into the program.
+This loads an image into the program.
 
 ---
 
@@ -53,14 +48,14 @@ You can reuse the printer, but only to draw the image that it was created with. 
 ---
 
 ```java
-printer.print(panel, new Point(0, 0));
+printer.print(screen.getTiles(), new Point(0, 0));
 ```
 
 This prints the image to the panel. The image's top-left corner will be at the cell (10x, 10y) on-screen.
 
-## Result
+### Result
 
-![](http://i.imgur.com/AjsMA8i.png)
+![](https://i.imgur.com/7MDE242.png)
 
 ## Image Used
 
