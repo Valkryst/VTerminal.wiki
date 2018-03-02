@@ -21,7 +21,6 @@ Ensure the font png image uses a transparent background with white characters. T
     * Font smoothing: Enabled
     * Super sampling: Disabled
     * Outline Thickness: 0
-* On the right-hand size of the screen, check every box. They should all be solid green.
 * Under *Options->Export Options*
     * All padding/spacing settings must be set to zero.
     * Force offsets to zero: Enabled
