@@ -34,6 +34,7 @@ Ensure the font png image uses a transparent background with white characters. T
     * Preset: White text with alpha
     * Font descriptor: Text
     * Textures: png
+* On the right-hand side of the screen, click every box, so that they're all solid green.
 * Do *Options->Save bitmap font as...* and save your font. This will generate a png and fnt file.
 
 ### Common Errors
