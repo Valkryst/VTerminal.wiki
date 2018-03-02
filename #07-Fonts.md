@@ -1,6 +1,6 @@
 A Font is comprised of an image file and a text file that tells the [FontLoader](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/font/FontLoader.java) how to split-up the image file into individual character images.
 
-## Creating a Font
+### Creating a Font
 
 Only mono-space and square fonts will render correctly.
 
@@ -18,8 +18,8 @@ Ensure the font png image uses a transparent background with white characters. T
     * Do not include kerning pairs: Enabled
     * Render from TrueType outline: Enabled
     * TrueType hinting: Enabled
-    * Font smoothing: Disabled
-    * Super sampling: Disabled
+    * Font smoothing: Enabled
+    * Super sampling: Enabled
     * Outline Thickness: 0
 * On the right-hand size of the screen, check every box. They should all be solid green.
 * Under *Options->Export Options*
@@ -35,3 +35,8 @@ Ensure the font png image uses a transparent background with white characters. T
     * Font descriptor: Text
     * Textures: png
 * Do *Options->Save bitmap font as...* and save your font. This will generate a png and fnt file.
+
+### Common Errors
+
+* The bitmap of the font must have 32 bit depth.
+    * Lower bit depths cause issues with the color-swapping algorithm used to color Tiles.
