@@ -13,7 +13,7 @@ Ensure the font png image uses a transparent background with white characters. T
     * Size (px): Set this to whichever size you desire.
     * Match char height: Disabled
     * Height %: 100
-    * Enable Bold and/or Italic if you want to. I generally prefer enabling Bold.
+    * Enable Bold and/or Italic if you want to.
     * Output invalid char glyph: Enabled
     * Do not include kerning pairs: Enabled
     * Render from TrueType outline: Enabled
