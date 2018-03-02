@@ -21,6 +21,7 @@ Ensure the font png image uses a transparent background with white characters. T
     * Font smoothing: Enabled
     * Super sampling: Disabled
     * Outline Thickness: 0
+    * **Note: There are no hard and fast rules for these settings, you may need to mess around a bit to get your exported font to look good.**
 * Under *Options->Export Options*
     * All padding/spacing settings must be set to zero.
     * Force offsets to zero: Enabled
