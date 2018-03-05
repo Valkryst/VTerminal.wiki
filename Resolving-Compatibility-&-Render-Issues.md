@@ -39,3 +39,7 @@ System.setProperty("sun.java2d.opengl", "true");
 ```
 
 **Your performance may seriously degrade when using Java2D without Direct3D or OpenGL.**
+
+### Solution #5 - Ensure Only Fullscreen or Windowed Mode Is Used
+
+Ensure that you're not running the same Screen in both Fullscreen and Windowed mode at the same time.
