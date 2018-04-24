@@ -43,3 +43,9 @@ System.setProperty("sun.java2d.opengl", "true");
 ### Solution #5 - Ensure Only Fullscreen or Windowed Mode Is Used
 
 Ensure that you're not running the same Screen in both Fullscreen and Windowed mode at the same time.
+
+---
+
+If your OS is a Linux variant and you're experiencing slowness or stuttering, then enabling Toolkit Sync in the `Screen` class may resolve your issues. Setting the `Screen`'s `useToolkitSyncInRenderLoop` variable to `true` will cause `Toolkit.getDefaultToolkit().sync();` to be called on every call to the `Screen`'s `draw()` function.
+
+This solution may *slightly* impact render performance as it has been reported that `Toolkit.getDefaultToolkit().sync();` can eat up a number of CPU cycles.
