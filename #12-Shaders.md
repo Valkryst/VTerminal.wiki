@@ -8,4 +8,4 @@ There are many shaders supplied with VTerminal and they can, in many cases, be m
 
 This image may not include every currently available shader.
 
-![](https://i.imgur.com/OaevHkv.png)
+![](blob:https://imgur.com/3bf6a3fb-8afe-4ba6-a1de-19e7910c5a9e)
