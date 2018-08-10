@@ -46,6 +46,24 @@ Ensure that you're not running the same Screen in both Fullscreen and Windowed m
 
 ---
 
+If your OS is a Windows variant and larger font sizes such as 16pt, 18pt, and 20pt are extremely large on your screen, then you may have your UI scaling set to a value above 100%.
+
+### Solution #1 - Windows Settings
+
+The easiest solution is to set Windows' UI scaling to 100%. See the following links for pointers on how to change the scale value.
+
+* [Windows 7](https://technet.microsoft.com/en-us/library/ff629368.aspx)
+* [Windows 8](https://www.itprotoday.com/windows-server/hands-windows-81-desktop-display-scaling)
+* [Windows 10](https://www.pcworld.com/article/2953978/displays/use-windows-10s-individual-display-scaling-to-perfect-your-multi-monitor-setup.html)
+
+### Solution #2 - Java CLI Flag
+
+If you don't want to alter Windows' UI scale, then you can add the *-Dsun.java2d.uiScale=1.0* command-line flag when running your Jar. It can be set in both Eclipse and IntelliJ, but you can also run the Jar with the *java -jar -Dsun.java2d.uiScale=1.0 filename.jar*.
+
+---
+
 If your OS is a Linux variant and you're experiencing slowness or stuttering, then enabling Toolkit Sync in the `Screen` class may resolve your issues. Setting the `Screen`'s `useToolkitSyncInRenderLoop` variable to `true` will cause `Toolkit.getDefaultToolkit().sync();` to be called on every call to the `Screen`'s `draw()` function.
 
 This solution may *slightly* impact render performance as it has been reported that `Toolkit.getDefaultToolkit().sync();` can eat up a number of CPU cycles.
+
+---
