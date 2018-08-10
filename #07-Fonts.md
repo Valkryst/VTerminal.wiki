@@ -19,6 +19,7 @@ Ensure the font png image uses a transparent background with white characters. T
     * Render from TrueType outline: Enabled
     * TrueType hinting: Enabled
     * Font smoothing: Enabled
+         * This may lead to some *very* strange rendering issues on smaller size fonts, so it may be beneficial to disable this.
     * Super sampling: Disabled
     * Outline Thickness: 0
     * **Note: There are no hard and fast rules for these settings, you may need to mess around a bit to get your exported font to look good.**
