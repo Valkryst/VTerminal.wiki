@@ -35,7 +35,7 @@ As with the previous solution, you can perform this step VIA program arguments o
 
 ```java
 System.setProperty("sun.java2d.d3d", "false");
-System.setProperty("sun.java2d.opengl", "true");
+System.setProperty("sun.java2d.opengl", "false");
 ```
 
 **Your performance may seriously degrade when using Java2D without Direct3D or OpenGL.**
