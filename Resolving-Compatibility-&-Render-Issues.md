@@ -50,7 +50,7 @@ If your OS is a Windows variant and larger font sizes such as 16pt, 18pt, and 20
 
 ### Solution #1 - Windows Settings
 
-The easiest solution is to set Windows' UI scaling to 100%. See the following links for pointers on how to change the scale value.
+The easiest solution is to set Windows' UI scaling to 100%. See the following links for pointers on how to change the scale value. You should restart your computer after making the change.
 
 * [Windows 7](https://technet.microsoft.com/en-us/library/ff629368.aspx)
 * [Windows 8](https://www.itprotoday.com/windows-server/hands-windows-81-desktop-display-scaling)
