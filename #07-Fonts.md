@@ -43,3 +43,5 @@ Ensure the font png image uses a transparent background with white characters. T
 
 * The bitmap of the font must have 32 bit depth.
     * Lower bit depths cause issues with the color-swapping algorithm used to color Tiles.
+* Your exported font may have aliasing on the characters. Open the resulting *.png* image in the editing program of your choice, then add a layer below the main image and fill it with black. If there are semi-transparent pixels on the sides of your characters, then you should play around with the settings until they go away.
+    * Aliasing on the font characters can cause issues with the image manipulation algorithms in the *ImageCache* class.
