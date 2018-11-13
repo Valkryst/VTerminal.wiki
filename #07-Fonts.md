@@ -12,6 +12,7 @@ Ensure the font png image uses a transparent background with white characters. T
     * Charset: Unicode
     * Size (px): Set this to whichever size you desire.
     * Match char height: Disabled
+        * This isn't a requirement, you could leave it Enabled.
     * Height %: 100
     * Enable Bold and/or Italic if you want to.
     * Output invalid char glyph: Enabled
