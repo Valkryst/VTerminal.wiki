@@ -1,6 +1,6 @@
 ## Shaders
 
-Adding or removing a shader to/from am *Tile*/*GraphicTile* causes the ImageCache to re-generate the Tile's sprite. This causes a number of computationally expensive operations to be run.
+Adding or removing a shader to/from a *Tile*/*GraphicTile* causes the ImageCache to re-generate the Tile's sprite. This causes a number of computationally expensive operations to be run.
 
 ## Hardware/Software
 
