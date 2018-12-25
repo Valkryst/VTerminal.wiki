@@ -17,7 +17,7 @@ Ensure the font png image uses a transparent background with white characters. T
     * Enable Bold and/or Italic if you want to.
     * Output invalid char glyph: Enabled
     * Do not include kerning pairs: Enabled
-        * Regardless of what you set this to, VTerminal ignored all kerning information.
+        * Regardless of what you set this to, VTerminal ignores all kerning information in the outputted **.fnt* file.
     * Render from TrueType outline: Enabled
     * TrueType hinting: Enabled
     * Font smoothing: Enabled
