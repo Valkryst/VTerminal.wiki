@@ -1,4 +1,4 @@
-All documentation is currently being rewritten and uploaded [here](https://valkryst.com/Sections/VTerminal/index.html).
+All documentation is currently being rewritten and uploaded [here](https://valkryst.com/Sections/VTerminal/index.html). As I progress, the old and outdated pages on this Wiki are being deleted and new links are being added below.
 
 * [Creating a Screen](https://valkryst.com/Sections/VTerminal/Articles/Creating%20a%20Screen/index.html)
 * [Loading a Font](https://valkryst.com/Sections/VTerminal/Articles/Loading%20a%20Font/index.html)
