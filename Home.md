@@ -11,3 +11,5 @@ All documentation is currently being rewritten and uploaded [here](https://valkr
 * [Creating a Screen](https://valkryst.com/Sections/VTerminal/Articles/Creating%20a%20Screen/index.html)
 * [Loading a Font](https://valkryst.com/Sections/VTerminal/Articles/Loading%20a%20Font/index.html)
 * [Windowed & Full-Screen Mode](https://valkryst.com/Sections/VTerminal/Articles/Windowed%20&%20Fullscreen%20Mode/index.html)
+* [Drawing on Tiles](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20on%20Tiles/index.html)
+* [Shaders](https://valkryst.com/Sections/VTerminal/Articles/Shaders/index.html)
