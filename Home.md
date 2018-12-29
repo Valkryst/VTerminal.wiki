@@ -1,13 +1,13 @@
-All documentation is currently being rewritten and uploaded [here](https://valkryst.com/Sections/VTerminal/index.html). As I progress, the old and outdated pages on this Wiki are being deleted and new links are being added below.
-
-* [Creating a Screen](https://valkryst.com/Sections/VTerminal/Articles/Creating%20a%20Screen/index.html)
-* [Loading a Font](https://valkryst.com/Sections/VTerminal/Articles/Loading%20a%20Font/index.html)
-* [Windowed & Full-Screen Mode](https://valkryst.com/Sections/VTerminal/Articles/Windowed%20&%20Fullscreen%20Mode/index.html)
-
----
-
 Welcome to the VTerminal wiki!
 
 Along with this documentation, I recommend viewing the [sample code](https://github.com/Valkryst/VTerminal/tree/master/samples), opening an issue if you have additional questions, or joining the [VTerminal Discord channel](https://discord.gg/57dx68W).
 
 I'm also slowly, but surely working on a series of [tutorials](https://github.com/Valkryst/VTerminal_Tutorial/wiki/%23000---Requirements) aimed at making a basic Roguelike game.
+
+---
+
+All documentation is currently being rewritten and uploaded [here](https://valkryst.com/Sections/VTerminal/index.html). As I progress, the old and outdated pages on this Wiki are being deleted and new links are being added below.
+
+* [Creating a Screen](https://valkryst.com/Sections/VTerminal/Articles/Creating%20a%20Screen/index.html)
+* [Loading a Font](https://valkryst.com/Sections/VTerminal/Articles/Loading%20a%20Font/index.html)
+* [Windowed & Full-Screen Mode](https://valkryst.com/Sections/VTerminal/Articles/Windowed%20&%20Fullscreen%20Mode/index.html)
