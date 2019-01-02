@@ -12,4 +12,7 @@ All documentation is currently being rewritten and uploaded [here](https://valkr
 * [Loading a Font](https://valkryst.com/Sections/VTerminal/Articles/Loading%20a%20Font/index.html)
 * [Windowed & Full-Screen Mode](https://valkryst.com/Sections/VTerminal/Articles/Windowed%20&%20Fullscreen%20Mode/index.html)
 * [Drawing on Tiles](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20on%20Tiles/index.html)
+* [Drawing Ellipses](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Ellipses/index.html)
+* [Drawing Rectangles](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Rectangles/index.html)
+* [Drawing Lines](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Lines/index.html)
 * [Shaders](https://valkryst.com/Sections/VTerminal/Articles/Shaders/index.html)
