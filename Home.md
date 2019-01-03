@@ -18,3 +18,5 @@ All documentation is currently being rewritten and uploaded [here](https://valkr
 * [Drawing Triangles](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Triangles/index.html)
 * [Drawing Images](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Images/index.html)
 * [Shaders](https://valkryst.com/Sections/VTerminal/Articles/Shaders/index.html)
+* [Performance Tips](https://valkryst.com/Sections/VTerminal/Articles/Performance%20Tips/index.html)
+* [Resolving Compatibility & Render Issues](https://valkryst.com/Sections/VTerminal/Articles/Resolving%20Compatibility%20&%20Render%20Issues/index.html)
