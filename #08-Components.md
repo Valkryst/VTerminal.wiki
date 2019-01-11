@@ -1,1 +1,0 @@
-Components are parts of a GUI, such as buttons, combo boxes, progress bars, etc... that can be placed on a Screen.
