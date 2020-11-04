@@ -6,7 +6,7 @@ I'm also slowly, but surely working on a series of [tutorials](https://github.co
 
 ---
 
-All documentation is currently being rewritten and uploaded [here](https://valkryst.com/Sections/VTerminal/index.html). As I progress, the old and outdated pages on this Wiki are being deleted and new links are being added below.
+All documentation is currently being rewritten and uploaded [here](https://valkryst.com/posts?search=VTerminal). As I progress, the old and outdated pages on this Wiki are being deleted and new links are being added below.
 
 * [Creating a Screen](https://valkryst.com/posts/8)
 * [Loading a Font](https://valkryst.com/posts/7)
