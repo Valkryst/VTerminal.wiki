@@ -8,9 +8,9 @@ I'm also slowly, but surely working on a series of [tutorials](https://github.co
 
 All documentation is currently being rewritten and uploaded [here](https://valkryst.com/Sections/VTerminal/index.html). As I progress, the old and outdated pages on this Wiki are being deleted and new links are being added below.
 
-* [Creating a Screen](https://valkryst.com/Sections/VTerminal/Articles/Creating%20a%20Screen/index.html)
-* [Loading a Font](https://valkryst.com/Sections/VTerminal/Articles/Loading%20a%20Font/index.html)
-* [Windowed & Full-Screen Mode](https://valkryst.com/Sections/VTerminal/Articles/Windowed%20&%20Fullscreen%20Mode/index.html)
+* [Creating a Screen](https://valkryst.com/posts/8)
+* [Loading a Font](https://valkryst.com/posts/7)
+* [Windowed & Full-Screen Mode](https://valkryst.com/posts/9)
 * [Drawing Tiles](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Tiles/index.html)
 * [Drawing Ellipses](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Ellipses/index.html)
 * [Drawing Rectangles](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Rectangles/index.html)
@@ -20,7 +20,7 @@ All documentation is currently being rewritten and uploaded [here](https://valkr
 * [Shaders](https://valkryst.com/Sections/VTerminal/Articles/Shaders/index.html)
 * [Performance Tips](https://valkryst.com/Sections/VTerminal/Articles/Performance%20Tips/index.html)
 * [Resolving Compatibility & Render Issues](https://valkryst.com/Sections/VTerminal/Articles/Resolving%20Compatibility%20&%20Render%20Issues/index.html)
-* [Creating Fonts](https://valkryst.com/Sections/VTerminal/Articles/Creating%20Fonts/index.html)
+* [Creating Fonts](https://valkryst.com/posts/6)
 
 ---
 
