@@ -9,7 +9,7 @@ All documentation is currently being rewritten and uploaded [here](https://valkr
 * [Creating a Screen](https://valkryst.com/posts/8)
 * [Loading a Font](https://valkryst.com/posts/7)
 * [Windowed & Full-Screen Mode](https://valkryst.com/posts/9)
-* [Drawing Tiles](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Tiles/index.html)
+* [Drawing Tiles](https://valkryst.com/posts/12)
 * [Drawing Ellipses](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Ellipses/index.html)
 * [Drawing Rectangles](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Rectangles/index.html)
 * [Drawing Lines](https://valkryst.com/Sections/VTerminal/Articles/Drawing%20Lines/index.html)
