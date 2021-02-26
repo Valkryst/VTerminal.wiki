@@ -2,9 +2,13 @@ Welcome to the VTerminal wiki!
 
 Along with this documentation, I recommend viewing the [sample code](https://github.com/Valkryst/VTerminal/tree/master/samples), opening an issue if you have additional questions, or joining the [VTerminal Discord channel](https://discord.gg/TwgPHSW).
 
----
+## New Documentation
 
-All documentation is currently being rewritten and uploaded [here](https://valkryst.com/posts?search=VTerminal). As I progress, the old and outdated pages on this Wiki are being deleted and new links are being added below.
+* [Creating a Screen](https://valkryst.com/posts/22)
+
+## Old Documentation
+
+The following documentation was originally written for versions `2020.12.28` and below.
 
 * [Creating a Screen](https://valkryst.com/posts/8)
 * [Loading a Font](https://valkryst.com/posts/7)
