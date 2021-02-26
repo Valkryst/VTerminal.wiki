@@ -8,7 +8,7 @@ Along with this documentation, I recommend viewing the [sample code](https://git
 
 ## Old Documentation
 
-The following documentation was originally written for versions `2020.12.28` and below.
+The following documentation was originally written for versions `2020.12.28` and below. The pages in the index are also for this version. All new documentation can be found in the links above.
 
 * [Creating a Screen](https://valkryst.com/posts/8)
 * [Loading a Font](https://valkryst.com/posts/7)
