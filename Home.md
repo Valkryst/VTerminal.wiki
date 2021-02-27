@@ -26,4 +26,4 @@ The following documentation was originally written for versions `2020.12.28` and
 
 ---
 
-You will need JDK11 to work with VTerminal.
+You will need JDK15 to work with VTerminal.
