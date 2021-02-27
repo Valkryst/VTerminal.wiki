@@ -5,6 +5,7 @@ Along with this documentation, I recommend viewing the [sample code](https://git
 ## New Documentation
 
 * [Creating a Screen](https://valkryst.com/posts/22)
+* [Drawing a Screen](https://valkryst.com/posts/23)
 
 ## Old Documentation
 
