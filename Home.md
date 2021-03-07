@@ -8,6 +8,7 @@ Along with this documentation, I recommend viewing the [sample code](https://git
 * [Drawing a Screen](https://valkryst.com/posts/23)
 * [Resetting a Screen](https://valkryst.com/posts/24)
 * [Repainting a Screen](https://valkryst.com/posts/25)
+* [Layering a Screen](https://valkryst.com/posts/26)
 
 ## Old Documentation
 
