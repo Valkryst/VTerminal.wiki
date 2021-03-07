@@ -1,6 +1,6 @@
 Welcome to the VTerminal wiki!
 
-Along with this documentation, I recommend viewing the [sample code](https://github.com/Valkryst/VTerminal/tree/master/src/test/java/com/valkryst/VTerminal/example), opening an issue if you have additional questions, or joining the [VTerminal Discord channel](https://discord.gg/TwgPHSW).
+Along with this documentation, I recommend viewing the [sample code](https://github.com/Valkryst/VTerminal/tree/master/src/example), opening an issue if you have additional questions, or joining the [VTerminal Discord channel](https://discord.gg/TwgPHSW).
 
 ## New Documentation
 
