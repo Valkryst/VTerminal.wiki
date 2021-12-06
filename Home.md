@@ -9,6 +9,7 @@ Along with this documentation, I recommend viewing the [sample code](https://git
 * [Resetting a Screen](https://www.valkryst.com/posts/24)
 * [Repainting a Screen](https://www.valkryst.com/posts/25)
 * [Layering a Screen](https://www.valkryst.com/posts/26)
+* [Displaying a Level/Map](https://www.valkryst.com/posts/29)
 
 ## Old Documentation
 
